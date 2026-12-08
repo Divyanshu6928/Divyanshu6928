@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://itsdg.vercel.app/"><img src="assets/header.svg" width="100%" alt="Divyanshu Gupta. Full-stack developer and UI/UX designer. I build interfaces that feel effortless."/></a>
+<a href="https://itsdg.framer.website/"><img src="assets/header.svg" width="100%" alt="Divyanshu Gupta. Full-stack developer and UI/UX designer. I build interfaces that feel effortless."/></a>
 
 <a href="mailto:lyricalv15@gmail.com"><img src="assets/btn-email.svg" height="64" alt="Email me"/></a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/divyanshugupta/"><img src="assets/btn-linkedin.svg" height="64" alt="LinkedIn"/></a>&nbsp;&nbsp;
